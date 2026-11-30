@@ -1,6 +1,6 @@
 package OOP;
 
-public class Auto extends Veicolo {
+public class Auto extends Veicolo implements Manutenibile{
 
     private int numeroPorte;
 
@@ -19,5 +19,10 @@ public class Auto extends Veicolo {
     @Override
     public String descrivi() {
         return "Auto: " + getMarca() + " - " + numeroPorte + " porte";
+    }
+
+    @Override
+    public String descriviManutenzione(){
+        return "Auto " + getMarca() + " : controllo olio e freni";
     }
 }

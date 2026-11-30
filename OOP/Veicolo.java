@@ -1,6 +1,6 @@
 package OOP;
 
-public class Veicolo {
+public abstract class Veicolo {
 
     private String marca;
 
@@ -25,7 +25,5 @@ public class Veicolo {
         return anno;
     }
 
-    public String descrivi() {
-        return "Veicolo: " + getMarca();
-    }
+    public abstract String descrivi();
 }
