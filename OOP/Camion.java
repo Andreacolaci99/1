@@ -18,11 +18,11 @@ public class Camion extends Veicolo implements Manutenibile {
 
     @Override
     public String descrivi() {
-        return "Camion " + getMarca() + " - capacità " + getCapacitaCaricoKg() + " kg";
+        return "Camion: " + getMarca() + " - capacità " + getCapacitaCaricoKg() + " kg";
     }
 
     @Override
     public String descriviManutenzione() {
-        return "Camion" + getMarca() + ": controllo freni e carico";
+        return "Camion: " + getMarca() + " controllo freni e carico";
     }
 }
