@@ -1,3 +1,4 @@
+import MAP.Prodotto;
 
 public class UsaProdotto{
 

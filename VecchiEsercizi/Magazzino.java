@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.List;
 
+import MAP.Prodotto;
+
 public class Magazzino {
 
     private List<Prodotto> prodotti = new ArrayList<>();
